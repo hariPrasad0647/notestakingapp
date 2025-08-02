@@ -1,0 +1,64 @@
+.note-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.save-btn {
+  background-color: #36d7b7;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #2bb39c;
+}
+
+.notes-heading {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+.notes-list {
+  margin-top: 10px;
+}
+
+.note-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+}
+
+.note-item h3 {
+  margin: 0 0 5px 0;
+}
+
+.note-item p {
+  margin: 0;
+}

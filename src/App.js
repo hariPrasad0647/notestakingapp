@@ -1,23 +1,20 @@
-import logo from './logo.svg';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Login from './components/login';
+import NoteApp from './components/home';
+import SignUpForm from './components/signup';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/register" element={<SignUpForm />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/" element={<NoteApp />} />
+          {/* You can add a default route here if needed */}
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }
